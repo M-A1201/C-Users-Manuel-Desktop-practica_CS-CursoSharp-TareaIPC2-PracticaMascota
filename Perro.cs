@@ -1,5 +1,5 @@
 using System;
-class Perro
+class Perro: Mascota
 {
     public void labrar()
     {
@@ -8,7 +8,7 @@ class Perro
 
     public string Nombre
     {
-        get{return Nombre;}
+        get{return nombre;}
     }
     
 }
