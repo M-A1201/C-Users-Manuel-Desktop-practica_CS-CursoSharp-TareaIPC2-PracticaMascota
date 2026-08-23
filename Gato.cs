@@ -1,8 +1,8 @@
 using System;
-class Gato
+class Gato:Mascota
 {
     public string Nombre
     {
-        get{return Nombre;}
+        get{return nombre;}
     }
 }

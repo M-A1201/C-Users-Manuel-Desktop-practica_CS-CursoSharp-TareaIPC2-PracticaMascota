@@ -1,8 +1,8 @@
 using System;
-class Mascota
+abstract class Mascota
 {
-    private string nombre;
+    protected string nombre;
     private int edad;
     private double peso;
-    
+
 }
